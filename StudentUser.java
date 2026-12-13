@@ -11,8 +11,20 @@ public class StudentUser {
         this.Branchname = Branchname;
         this.RollNo = RollNo;
 
-
-        
-
     } 
+    public void showdetails() {
+        System.out.println(Name);
+        System.out.println(CourseName);
+        System.out.println(Branchname);
+        System.out.println(RollNo);
+    }
+
+    public void ChangeBranch(String Branchname){
+        this.Branchname = this.Branchname;
+    }
+}
+
+public static void main(String arg[]){
+    
+
 }
