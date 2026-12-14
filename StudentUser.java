@@ -1,5 +1,5 @@
 
-public class StudentUser {
+static public class StudentUser {
     String Name;
     String CourseName;
     String Branchname;
@@ -25,6 +25,8 @@ public class StudentUser {
 }
 
 public static void main(String arg[]){
-    
-
+    StudentUser s1 = new StudentUser("kingbhai", "B.Tech", "CS", 90);
+    s1.showdetails();
+    s1.ChangeBranch("IT");
+    s1.showdetails();
 }
