@@ -22,11 +22,14 @@ static public class StudentUser {
     public void ChangeBranch(String Branchname){
         this.Branchname = this.Branchname;
     }
+    public void ChangeName(String Name) {
+        this.Name = this.Name;
+    }
 }
 
 public static void main(String arg[]){
-    StudentUser s1 = new StudentUser("kingbhai", "B.Tech", "CS", 90);
+    StudentUser s1 = new StudentUser("hamid", "B pharma", "py", 17);
     s1.showdetails();
-    s1.ChangeBranch("IT");
+    s1.ChangeBranch("py");
     s1.showdetails();
 }
